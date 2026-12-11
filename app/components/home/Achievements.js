@@ -1,6 +1,6 @@
 export default function Achievements() {
   return (
-    <div className="container numbers" aria-label="Portfolio achievements">
+    <div className="container numbers" aria-label="Reported project results">
       <div className="number-card">
         <strong className="gradient-text">{"4+ years"}</strong>
         <span>{"Growth & digital marketing experience"}</span>

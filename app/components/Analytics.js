@@ -8,7 +8,7 @@ export default function Analytics() {
         strategy="afterInteractive"
       />
       <Script
-        id="portfolio-analytics"
+        id="site-analytics"
         src="/scripts/analytics.js"
         strategy="afterInteractive"
       />

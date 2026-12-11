@@ -3,6 +3,35 @@ import assert from "node:assert/strict";
 
 const origin = process.env.TEST_ORIGIN || "http://localhost:3005";
 
+test("all public pages share one assistant and contain no retired wording", async () => {
+  for (const path of ['/', '/work/ecommerce', '/work/hospitality', '/work/b2c/goldandretail']) {
+    const response = await fetch(origin + path);
+    assert.equal(response.status, 200, path);
+    const html = await response.text();
+    assert.doesNotMatch(html, /portfolio/i, path);
+    assert.equal([...html.matchAll(/id="maruti-chatbot"/g)].length, 1, path);
+    assert.match(html, /Clear chat/);
+    const graphs = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
+    for (const graph of graphs) assert.ok(JSON.parse(graph[1]));
+  }
+});
+
+test("AI discovery guide and crawl controls agree on canonical public pages", async () => {
+  const response = await fetch(origin + '/llms.txt');
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get('content-type'), /text\/plain/);
+  const guide = await response.text();
+  const sitemap = await fetch(origin + '/sitemap.xml').then(r => r.text());
+  for (const path of ['/work/ecommerce', '/work/hospitality', '/work/b2c/goldandretail']) {
+    assert.ok(guide.includes('https://maruti-khapare.vercel.app' + path));
+    assert.ok(sitemap.includes('https://maruti-khapare.vercel.app' + path));
+  }
+  const robots = await fetch(origin + '/robots.txt').then(r => r.text());
+  assert.match(robots, /Allow: \//);
+  assert.match(robots, /Disallow: \/api\//);
+  assert.match(robots, /Sitemap: https:\/\/maruti-khapare.vercel.app\/sitemap.xml/);
+});
+
 test("case study is indexable, linked and contains its substantive sections", async () => {
   const response = await fetch(`${origin}/work/ecommerce`);
   assert.equal(response.status, 200);

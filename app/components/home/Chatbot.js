@@ -5,15 +5,16 @@ import { getResponse } from "./assistant-data";
 import BookingForm from "./BookingForm";
 
 const welcome =
-  "Hi, I’m Maruti’s portfolio assistant. Ask me about Maruti’s background, skills, experience, projects, contact details, or resume.";
+  "Hi, I’m Maruti’s website assistant. Ask about the work, skills and case studies published here, or how to get in touch.";
 const suggestions = [
   ["About", "Tell me about Maruti"],
-  ["Role", "What does Maruti do?"],
+  ["Role", "What roles are listed?"],
   ["Skills", "What skills does Maruti have?"],
   ["Projects", "What projects has Maruti worked on?"],
   ["Contact", "How can I contact Maruti?"],
-  ["Resume", "Show me Maruti's resume"],
 ];
+
+const storageKey = "maruti-site-chat";
 
 // Only trusted assistant templates contain links. Visitor messages render as text.
 function Reply({ text }) {
@@ -27,7 +28,7 @@ function Reply({ text }) {
         <a
           key={index}
           href={match[1]}
-          target="_blank"
+          target={match[1].startsWith('/') ? undefined : '_blank'}
           rel="noopener noreferrer"
         >
           {match[2]}
@@ -43,6 +44,28 @@ export default function Chatbot() {
   const [input, setInput] = useState("");
   const [messages, setMessages] = useState([{ sender: "bot", text: welcome }]);
   const area = useRef(null);
+  const [restored, setRestored] = useState(false);
+
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(storageKey) || 'null');
+      if (Array.isArray(saved)) {
+        const valid = saved.filter((item) => item &&
+          ['user', 'bot'].includes(item.sender) && typeof item.text === 'string');
+        if (valid.length) setMessages(valid.slice(-100));
+      }
+    } catch { /* Storage may be unavailable in private browsing. */ }
+    setRestored(true);
+  }, []);
+
+  useEffect(() => {
+    if (!restored) return;
+    try {
+      sessionStorage.setItem(storageKey, JSON.stringify(
+        messages.filter((item) => !item.booking).slice(-100)
+      ));
+    } catch { /* The current conversation still works without storage. */ }
+  }, [messages, restored]);
 
   useEffect(() => {
     function openBooking(event) {
@@ -88,9 +111,13 @@ export default function Chatbot() {
           <div>
             <h3>Ask about Maruti</h3>
             <p>
-              Answers about Maruti’s work, skills, projects, resume and contact
+              Answers from this website about Maruti’s work and capabilities
             </p>
           </div>
+          <button type="button" onClick={() => {
+            setMessages([{ sender: 'bot', text: welcome }]);
+            try { sessionStorage.removeItem(storageKey); } catch {}
+          }}>Clear chat</button>
           <button
             aria-label="Close chatbot"
             id="chatbotClose"

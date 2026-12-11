@@ -1,8 +1,8 @@
-# Maruti Khapare — portfolio
+# Maruti Khapare — SEO and growth marketing
 
-[View the live portfolio and case studies](https://maruti-khapare.vercel.app/#work)
+[View the website and case studies](https://maruti-khapare.vercel.app/#work)
 
-A Next.js App Router portfolio built with React, with an OLRAA case study and a server-side Google Calendar booking endpoint.
+A Next.js App Router website built with React, with ecommerce, hospitality and jewellery case studies and a server-side Google Calendar booking endpoint.
 
 ## Develop
 

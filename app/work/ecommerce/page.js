@@ -159,14 +159,14 @@ export default function Olraa() {
           <a
             className="signature"
             href="/"
-            aria-label="Maruti Khapare portfolio home"
+            aria-label="Maruti Khapare site home"
           >
             <span className="monogram">MK</span>
             <span>
               Maruti Khapare<small>SEARCH. STRATEGY. GROWTH.</small>
             </span>
           </a>
-          <nav aria-label="Portfolio navigation">
+          <nav aria-label="Site navigation">
             <a href="/#work">All work</a>
             <a className="header-contact" href="mailto:makhapare@gmail.com">
               Let’s talk <Arrow />
@@ -1011,7 +1011,7 @@ export default function Olraa() {
       </main>
       <footer className="case-footer">
         <div className="case-wrap">
-          <a className="monogram" href="/" aria-label="Portfolio home">
+          <a className="monogram" href="/" aria-label="Site home">
             MK
           </a>
           <p>Maruti Khapare · Search, strategy & growth</p>

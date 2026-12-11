@@ -6,12 +6,12 @@ export default function About() {
           <div className="section-kicker">{"About me"}</div>
           <div className="section-head">
             <h2>
-              {"Growth is more than "}
-              <span className="gradient-text">{"running campaigns."}</span>
+              {"Start with the "}
+              <span className="gradient-text">{"customer’s decision."}</span>
             </h2>
             <p>
               {
-                "I work at the intersection of business goals, search discoverability, performance marketing, analytics and user experience. From a large-scale e-commerce SEO architecture to conversion-focused lead funnels, my work is about connecting execution to outcomes."
+                "A product catalogue, a hotel booking and a showroom visit ask different things of a customer. I look at what people need to know before they act, then connect search intent, useful content and the next step on the website. The case studies show how that thinking changes across industries."
               }
             </p>
           </div>
@@ -29,7 +29,7 @@ export default function About() {
           <h3>{"Discover → Build → Measure → Improve"}</h3>
           <p>
             {
-              "I map the customer journey, prioritize high-impact opportunities, coordinate creative and technical execution, then measure performance using GA4, GSC and campaign data."
+              "I review the customer journey and the available evidence before choosing channels. I prioritise the work, coordinate creative and technical execution, and use GA4, Search Console and campaign data to decide what needs attention next."
             }
           </p>
           <div className="chipset">

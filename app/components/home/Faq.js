@@ -3,7 +3,7 @@ import { homeFaqs } from "../../lib/seo";
 export default function Faq() {
   return (
     <section
-      className="section portfolio-faq"
+      className="section site-faq"
       id="faq"
       aria-labelledby="faq-heading"
     >

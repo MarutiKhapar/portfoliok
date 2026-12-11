@@ -110,7 +110,7 @@ export async function POST(request) {
     const clean = (s) => s.replace(/[<>\r\n]/g, " ").trim();
     const event = {
       summary: `Intro call — ${clean(name)}`,
-      description: `Booked via Maruti's portfolio.\nVisitor: ${clean(name)}\nEmail: ${clean(email)}\nTopic: ${clean(topic)}`,
+      description: `Booked via Maruti's site.\nVisitor: ${clean(name)}\nEmail: ${clean(email)}\nTopic: ${clean(topic)}`,
       start: { dateTime: istIso(date, time), timeZone: ZONE },
       end: { dateTime: new Date(end).toISOString(), timeZone: ZONE },
       attendees: [{ email: email.trim(), displayName: clean(name) }],
@@ -130,7 +130,7 @@ export async function POST(request) {
     );
     // Optional additional explicit owner notification via Resend.
     if (process.env.RESEND_API_KEY && process.env.BOOKING_FROM_EMAIL) {
-      const message = `New portfolio booking: ${clean(name)} (${clean(email)}) for ${date} ${time} IST. Topic: ${clean(topic)}. Event: ${created.htmlLink || ""}`;
+      const message = `New site booking: ${clean(name)} (${clean(email)}) for ${date} ${time} IST. Topic: ${clean(topic)}. Event: ${created.htmlLink || ""}`;
       const mail = await fetch("https://api.resend.com/emails", {
         method: "POST",
         headers: {
@@ -140,7 +140,7 @@ export async function POST(request) {
         body: JSON.stringify({
           from: process.env.BOOKING_FROM_EMAIL,
           to: [OWNER],
-          subject: `New portfolio call: ${clean(name)}`,
+          subject: `New site call: ${clean(name)}`,
           text: message,
         }),
       });

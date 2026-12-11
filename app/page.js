@@ -1,6 +1,5 @@
 import Header from "./components/home/Header";
 import Footer from "./components/home/Footer";
-import Chatbot from "./components/home/Chatbot";
 import PageSchema from "./components/StructuredData";
 import Faq from "./components/home/Faq";
 import { pageMetadata } from "./lib/seo";
@@ -34,7 +33,6 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
-      <Chatbot />
     </>
   );
 }

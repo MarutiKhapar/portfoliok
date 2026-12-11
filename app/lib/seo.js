@@ -4,17 +4,17 @@ export const personId = `${siteUrl}/#person`;
 export const pageDetails = {
   home: {
     path: "/",
-    title: "Maruti Khapare | SEO Consultant & Growth Marketing Portfolio",
+    title: "Maruti Khapare | SEO Consultant & Growth Marketing",
     description:
       "Explore Maruti Khapare’s work as an SEO consultant and growth marketer, with case studies in ecommerce SEO, hotel marketing and jewellery retail.",
     keywords: [
-      "SEO portfolio",
+      "technical SEO consultant",
       "growth marketing",
       "SEO consultant",
       "performance marketing",
     ],
     image: "/opengraph-image",
-    modified: "2026-11-06",
+    modified: "2026-12-12",
   },
   olraa: {
     path: "/work/ecommerce",
@@ -28,7 +28,7 @@ export const pageDetails = {
       "content strategy",
     ],
     image: "/olraa-social.png",
-    modified: "2026-11-06",
+    modified: "2026-12-12",
     headline: "From catalogue complexity to search discovery",
   },
   hospitality: {
@@ -43,17 +43,17 @@ export const pageDetails = {
       "OTA distribution",
     ],
     image: "/work/hospitality/opengraph-image",
-    modified: "2026-11-06",
+    modified: "2026-12-12",
     headline: "Known offline. Discoverable online.",
   },
   goldRetail: {
     path: "/work/b2c/goldandretail",
-    title: "Jewellery Marketing Case Study | MG Jewellers & Swayambhu Gold",
+    title: "Jewellery Marketing Case Study | Maruti Khapare",
     description:
       "See how MG Jewellers and Swayambhu Gold connected festive ads, influencer videos and village outreach with showroom visits in Belagavi.",
     keywords: ["jewellery marketing", "gold retail marketing", "jewellery marketing case study"],
     image: "/opengraph-image",
-    modified: "2026-11-06",
+    modified: "2026-12-12",
     headline: "From local awareness to showroom visits.",
   },
 };
@@ -91,7 +91,7 @@ export const homeFaqs = [
   {
     question: "What kind of marketing work do you do?",
     answer:
-      "I work across technical SEO, keyword and content strategy, paid acquisition, analytics and conversion journeys. My portfolio includes ecommerce, hospitality, logistics, healthcare and other service businesses.",
+      "I work across technical SEO, keyword and content strategy, paid acquisition, analytics and conversion journeys. My work spans ecommerce, hospitality, logistics, healthcare and other service businesses.",
   },
   {
     question: "How do you connect SEO with business goals?",

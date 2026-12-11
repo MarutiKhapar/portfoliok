@@ -8,12 +8,12 @@ export default function Hero() {
             {" Growth Strategy · SEO · PPC · AI Search"}
           </div>
           <h1>
-            <span>{"Turn strategy"}</span>
-            <span className="gradient-text">{"into growth."}</span>
+            <span>{"Search strategy."}</span>
+            <span className="gradient-text">{"Business growth."}</span>
           </h1>
           <p className="lead">
             {
-              "I’m Maruti Khapare, an SEO consultant and growth marketer. I connect search, paid media, analytics and customer journeys to build scalable acquisition systems and measurable business outcomes."
+              "I’m Maruti Khapare, an SEO consultant and growth marketer. I work on how people find a business, understand its offer and decide to enquire or buy. My work connects technical SEO, paid media and analytics with that journey."
             }
           </p>
           <div className="cta-row">
@@ -40,7 +40,7 @@ export default function Hero() {
         </div>
         <div
           className="dashboard"
-          aria-label="Highlights from reported portfolio results"
+          aria-label="Highlights from reported project results"
         >
           <div className="caption-hero">{"Ideas → traffic → revenue"}</div>
           <div className="dash-card dash-top">

@@ -120,7 +120,7 @@ export default function Hospitality() {
             <span className="monogram">MK</span>
             <span>Maruti Khapare</span>
           </a>
-          <nav aria-label="Portfolio navigation">
+          <nav aria-label="Site navigation">
             <a href="/#work">All work</a>
             <a className="header-contact" href="mailto:makhapare@gmail.com">
               Let’s talk ↗
@@ -573,7 +573,7 @@ export default function Hospitality() {
       </main>
       <footer className="case-footer">
         <div className="case-wrap">
-          <a className="monogram" href="/" aria-label="Portfolio home">
+          <a className="monogram" href="/" aria-label="Site home">
             MK
           </a>
           <p>Maruti Khapare · Search, strategy &amp; growth</p>

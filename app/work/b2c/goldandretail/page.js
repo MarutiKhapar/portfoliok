@@ -21,7 +21,7 @@ export default function GoldAndRetailCaseStudy() {
       <header className="case-header">
         <div className="case-wrap header-inner">
           <a className="signature" href="/"><span className="monogram">MK</span> Maruti Khapare</a>
-          <nav aria-label="Portfolio navigation"><a href="/#work">All work</a></nav>
+          <nav aria-label="Site navigation"><a href="/#work">All work</a></nav>
         </div>
       </header>
       <main id="main-content">

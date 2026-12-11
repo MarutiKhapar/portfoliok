@@ -1,17 +1,18 @@
 import Analytics from "./components/Analytics";
 import Motion from "./components/Motion";
+import Chatbot from "./components/home/Chatbot";
 import { SiteSchema } from "./components/StructuredData";
-import { siteUrl } from "./lib/seo";
+import { pageDetails, siteUrl } from "./lib/seo";
 import "./motion.css";
+import "./components/home/chatbot.css";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  applicationName: "Maruti Khapare Portfolio",
+  applicationName: "Maruti Khapare",
   creator: "Maruti Khapare",
   robots: { index: true, follow: true },
-  title: "Maruti Khapare — Search, Paid Media & Growth Strategy",
-  description:
-    "SEO, content strategy and integrated growth work by Maruti Khapare.",
+  title: pageDetails.home.title,
+  description: pageDetails.home.description,
 };
 
 export default function RootLayout({ children }) {
@@ -32,6 +33,7 @@ export default function RootLayout({ children }) {
       <body style={{ margin: 0 }}>
         <SiteSchema />
         {children}
+        <Chatbot />
         <Analytics />
         <Motion />
       </body>

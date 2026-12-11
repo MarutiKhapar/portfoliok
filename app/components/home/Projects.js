@@ -8,19 +8,19 @@ export default function Projects() {
         <div className="section-head">
           <div className="section-kicker">{"Selected work"}</div>
           <h2>
-            {"Proof of work, "}
-            <span className="gradient-text">{"not just promises."}</span>
+            {"Different industries. "}
+            <span className="gradient-text">{"Different decisions."}</span>
           </h2>
           <p>
             {
-              "Explore SEO, performance media and integrated growth projects. Performance metrics are self-reported and should be validated against platform data for formal case studies."
+              "Explore ecommerce SEO, hotel digital marketing, jewellery campaigns and other growth work. Each project has its own audience and constraints. Results marked as reported are self-reported; they are not independently audited."
             }
           </p>
         </div>
         <div
           className="filters"
           role="group"
-          aria-label="Filter portfolio projects"
+          aria-label="Filter projects"
         >
           <button
             data-filter="all"
@@ -61,8 +61,8 @@ export default function Projects() {
             <h3>Olraa &amp; The Desi Food</h3>
             <p>E-commerce SEO across catalogue structure, indexing and intent-led content. Olraa’s reported search presence includes 120,000 indexed pages; The Desi Food’s work focused on organic acquisition and sales.</p>
             <div className="project-bottom">
-              <strong>₹4 lakh organic revenue</strong>
-              <strong>~1.2M impressions · ~20k clicks</strong>
+              <strong>The Desi Food · ₹4 lakh reported organic revenue</strong>
+              <strong>OLRAA · ~1.2M reported impressions · ~20k clicks</strong>
               <div className="project-links">
                 <a href="https://olraa.com/us" target="_blank" rel="noopener noreferrer">Olraa website <span aria-hidden="true">↗</span></a>
                 <a href="https://thedesifood.com" target="_blank" rel="noopener noreferrer">The Desi Food website <span aria-hidden="true">↗</span></a>

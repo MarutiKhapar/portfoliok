@@ -15,8 +15,8 @@ export default function NotFound() {
     >
       <p>404 / PAGE NOT FOUND</p>
       <h1>Let’s get you back to the work.</h1>
-      <p>This page isn’t part of the portfolio.</p>
-      <a href="/">Return to Maruti’s portfolio →</a>
+      <p>This page isn’t part of the site.</p>
+      <a href="/">Return to Maruti’s site →</a>
     </main>
   );
 }

@@ -5,12 +5,12 @@ export default function Expertise() {
         <div className="section-head">
           <div className="section-kicker">{"Capabilities"}</div>
           <h2>
-            {"One growth partner. "}
-            <span className="gradient-text">{"Multiple levers."}</span>
+            {"Search, campaigns "}
+            <span className="gradient-text">{"and customer journeys."}</span>
           </h2>
           <p>
             {
-              "Research, strategy, execution and measurement across channels and customer lifecycle stages."
+              "The business problem shapes the work: being found, explaining the offer, bringing in enquiries or understanding where people drop off."
             }
           </p>
         </div>
@@ -20,7 +20,7 @@ export default function Expertise() {
             <h3>{"SEO & AI Search"}</h3>
             <p>
               {
-                "Technical SEO, architecture, crawling, indexing, scalable content and GEO-ready discoverability."
+                "Technical SEO, site architecture, crawling, indexing and content strategy that help search engines understand useful pages, including pages relevant to AI search."
               }
             </p>
           </article>
@@ -29,7 +29,7 @@ export default function Expertise() {
             <h3>{"Paid Acquisition"}</h3>
             <p>
               {
-                "Meta, Google and LinkedIn campaigns built around qualified demand, conversions and efficiency."
+                "Google Ads, Meta Ads and LinkedIn campaigns shaped around audience intent, relevant landing pages and qualified enquiries."
               }
             </p>
           </article>
@@ -38,7 +38,7 @@ export default function Expertise() {
             <h3>{"Analytics & CRO"}</h3>
             <p>
               {
-                "GA4, GTM, event tracking, user journeys, landing-page experiments and conversion diagnostics."
+                "GA4 and Google Tag Manager tracking, landing-page reviews and conversion analysis to understand what happens after a click."
               }
             </p>
           </article>
@@ -47,7 +47,7 @@ export default function Expertise() {
             <h3>{"360° Brand Growth"}</h3>
             <p>
               {
-                "Full-funnel strategy, positioning, social creative, CRM and integrated growth execution."
+                "Positioning, campaign creative and CRM journeys that connect how a business is discovered with how it follows up."
               }
             </p>
           </article>

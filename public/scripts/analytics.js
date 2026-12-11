@@ -29,7 +29,7 @@
       submit: true,
       capture_text_content: false
     },
-    // Record sessions for this low-traffic portfolio site.
+    // Record sessions for this low-traffic website.
     record_sessions_percent: 100,
     record_heatmap_data: true,
     // Recommended modern UTM behaviour.
@@ -43,18 +43,18 @@
   (function () {
     if (!window.mixpanel || typeof window.mixpanel.track !== 'function') return;
 
-    const SITE_NAME = 'Maruti Khapare Portfolio';
+    const SITE_NAME = 'Maruti Khapare';
 
     // Properties automatically attached to every manual event below.
     mixpanel.register({
       site_name: SITE_NAME,
       hosting_platform: 'Vercel',
-      site_type: 'Portfolio',
+      site_type: 'Site',
       site_version: '2026-08-mixpanel'
     });
 
     // A clear business-friendly event in addition to Mixpanel's automatic pageview.
-    mixpanel.track('Portfolio Viewed', {
+    mixpanel.track('Site Viewed', {
       page_title: document.title,
       page_path: window.location.pathname,
       page_url: window.location.href,
@@ -154,7 +154,7 @@
           return;
         }
 
-        // High-intent portfolio actions.
+        // High-intent site actions.
         if (href.includes('linkedin.com/in/maruti-khapare')) {
           mixpanel.track('LinkedIn Clicked', { location });
           return;

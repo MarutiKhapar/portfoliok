@@ -4,15 +4,15 @@ export default function Contact() {
       <div className="container">
         <div className="contact-block">
           <div className="section-kicker">
-            {"Let's build something meaningful"}
+            {"Have a role or project in mind?"}
           </div>
           <h2>
-            {"Ready for your next "}
-            <span className="gradient-text">{"growth milestone?"}</span>
+            {"Tell me what "}
+            <span className="gradient-text">{"you’re working on."}</span>
           </h2>
           <p>
             {
-              "Growth strategy, SEO, AI search, PPC or conversion funnels—let's connect."
+              "If you’re hiring or working through a search, campaign or conversion problem, we can start with the context and see where I can contribute."
             }
           </p>
           <div className="cta-row" style={{ justifyContent: "center" }}>
